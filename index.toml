@@ -15005,7 +15005,7 @@ metafile = true
 
 [[files]]
 file = "mods/vault-render-optimization.pw.toml"
-hash = "d52c095a98328c8cf080c17f53f9a0589ac04239f571536c0339046b6e6b7c0c"
+hash = "df72b7d94311d7886decadf91bf1d94be62be97dc180457360b3d33aa4177cf1"
 metafile = true
 
 [[files]]
@@ -15015,7 +15015,7 @@ metafile = true
 
 [[files]]
 file = "mods/vh-accelerator.pw.toml"
-hash = "97307a8446975ca1af46152abc6798dadb8083a817188e8fc11d55ad4dad2609"
+hash = "4e5fe2822e0c111f20ee51a016bcaeb2cdb9ddfaaf99d191bf83fb1936f45854"
 metafile = true
 
 [[files]]
@@ -15025,7 +15025,7 @@ metafile = true
 
 [[files]]
 file = "mods/vhat-can-i-roll-vault-hunters-3-addon.pw.toml"
-hash = "6cbb81585ec30f86870bcd0965260aa8fc1bdd3bd2de24c9d7222948b857c291"
+hash = "e887bfe346772935d4c50c16b1ab36161161efede92a9df8cf53ef3749609c14"
 metafile = true
 
 [[files]]
