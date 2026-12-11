@@ -1,13 +1,13 @@
 name = "Vault Render Optimization"
-filename = "vault_render_optimization.2.0.1.jar"
+filename = "vault_render_optimization.2.0.3.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "683cf543a5f4065a3486c62c13f17ce54d718727"
+hash = "c8268aedcabcaaef08dd4b7c148d96a55f71f9e3"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 9942989
+file-id = 10194976
 project-id = 1637635
