@@ -13989,6 +13989,14 @@ file = "defaultconfigs/xaero/lib/common.cfg"
 hash = "e027fcf33aea710373fb7ce3896ac216e81686066b7e37c1530fff14346de47a"
 
 [[files]]
+file = "mods/SophisticatedVHCompat-1.18.2-0.0.3-all.jar"
+hash = "0be04e97492c4b859e6e3a7025ece88d7202c0fc68dffed0ab70d558f5289295"
+
+[[files]]
+file = "mods/VH-Accelerator-1.3.5.jar"
+hash = "5def3260908a9af635003fbfbe61b2e062cfe7040dddcc82deb249e5a99b4d2a"
+
+[[files]]
 file = "mods/ae2-things-forge.pw.toml"
 hash = "954e95463edeb24b8a13e06940077ce4a0b1e03198f3caf46d9ca20c3ecabe3e"
 metafile = true
@@ -14104,6 +14112,10 @@ hash = "06fadd1cf6120d4c660bf130cc8e3f4c595d2b8471d2c8d860229df475ff1a18"
 metafile = true
 
 [[files]]
+file = "mods/chainedupdatesfix-forge-1.18.2-1.1.0.jar"
+hash = "f69091e4b54dd4319c70323be35d4c7d8efd8be0d02ec00bc6dc5e26381ec83e"
+
+[[files]]
 file = "mods/chestmonster.pw.toml"
 hash = "e1c13c8afd0b28ca997e6bdd8f81be60396ec0c06fcc5b7bb0d534594812d620"
 metafile = true
@@ -14147,6 +14159,10 @@ metafile = true
 file = "mods/comforts.pw.toml"
 hash = "ec07a59e95ec3c531c1e6b51e876e6afa5430fe5fb9b022067fa37dc0461b740"
 metafile = true
+
+[[files]]
+file = "mods/companioncodex-1.4.0.jar"
+hash = "a33dc38150a03dcdb87bff4319704e0754a894649c22a63ed1301822894fc28a"
 
 [[files]]
 file = "mods/compressium.pw.toml"
@@ -14819,6 +14835,10 @@ hash = "562c6d904be108b47389a1ecdc5ef8b31155c200033d716a6cc038ad49a3b259"
 metafile = true
 
 [[files]]
+file = "mods/the_vault-1.18.2-22.0.3-remastered.7285.jar"
+hash = "c01ffb5ad4ee67bc6d9521f6740354f9980c5faa26286c0d16f6fbb287cb616e"
+
+[[files]]
 file = "mods/thermal-dynamics.pw.toml"
 hash = "f00e247eede31df32e4b5b201e3cd99e746c76a5ce504e64a2ea10a8ca0fd576"
 metafile = true
@@ -14867,6 +14887,26 @@ metafile = true
 file = "mods/vault-render-optimization.pw.toml"
 hash = "120de0b1d84714da1369b7d2da0169fffb87ce6eb00af0203e5113a2442bbfaa"
 metafile = true
+
+[[files]]
+file = "mods/vault_render_optimization.2.1.0.jar"
+hash = "88f83a1c84892d3e085573d02db5dc9555f59896dac7ccc13d97340b831f09a0"
+
+[[files]]
+file = "mods/vaultarmory-1.2.0.jar"
+hash = "744aa4f62c404053eb2f27438f8eeaa7f90dcdf5d70ee24f955a14e94a608ff6"
+
+[[files]]
+file = "mods/vaultintegrations-1.18.2-1.0.27.jar"
+hash = "fc6c84ea1e958645ebf850d01640b130cea7ed1019327549379922c7d0594ac0"
+
+[[files]]
+file = "mods/vaultpartyui-2.0.1.jar"
+hash = "2011ec97abeca8aaf9b91bc9c8ce1102e0c683596b692516ab857a7f07ac5a9d"
+
+[[files]]
+file = "mods/vhatcaniroll-1.18.0.jar"
+hash = "36c880456d6c427ddae9d825e69cf3d2d46682e003f31454718e9e14aca2a80c"
 
 [[files]]
 file = "mods/waddles.pw.toml"
