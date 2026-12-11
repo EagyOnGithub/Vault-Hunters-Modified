@@ -14158,9 +14158,8 @@ hash = "ec07a59e95ec3c531c1e6b51e876e6afa5430fe5fb9b022067fa37dc0461b740"
 metafile = true
 
 [[files]]
-file = "mods/companion-codex.pw.toml"
-hash = "bcdb3e22d9853794d48485e8d844cf8fd36e8f54ee9ea3c86cf203b4a3c4cda2"
-metafile = true
+file = "mods/companioncodex-1.4.0.jar"
+hash = "a33dc38150a03dcdb87bff4319704e0754a894649c22a63ed1301822894fc28a"
 
 [[files]]
 file = "mods/compressium.pw.toml"
