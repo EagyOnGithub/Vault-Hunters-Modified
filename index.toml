@@ -14900,6 +14900,11 @@ file = "mods/vaultpartyui-2.0.1.jar"
 hash = "2011ec97abeca8aaf9b91bc9c8ce1102e0c683596b692516ab857a7f07ac5a9d"
 
 [[files]]
+file = "mods/vh-accelerator.pw.toml"
+hash = "07b51deb686595a68266ed3a45d694efb5ea4050123f521eba9255daed6e6e90"
+metafile = true
+
+[[files]]
 file = "mods/vhatcaniroll-1.18.0.jar"
 hash = "36c880456d6c427ddae9d825e69cf3d2d46682e003f31454718e9e14aca2a80c"
 
