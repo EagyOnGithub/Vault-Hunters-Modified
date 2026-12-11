@@ -14104,11 +14104,6 @@ hash = "06fadd1cf6120d4c660bf130cc8e3f4c595d2b8471d2c8d860229df475ff1a18"
 metafile = true
 
 [[files]]
-file = "mods/chained-updates-fix.pw.toml"
-hash = "46b2da542a946906fc35f67127677d8e7ad35ccf09ffe28e9d284e2da0fa9fa3"
-metafile = true
-
-[[files]]
 file = "mods/chestmonster.pw.toml"
 hash = "e1c13c8afd0b28ca997e6bdd8f81be60396ec0c06fcc5b7bb0d534594812d620"
 metafile = true
@@ -14151,11 +14146,6 @@ metafile = true
 [[files]]
 file = "mods/comforts.pw.toml"
 hash = "ec07a59e95ec3c531c1e6b51e876e6afa5430fe5fb9b022067fa37dc0461b740"
-metafile = true
-
-[[files]]
-file = "mods/companion-codex.pw.toml"
-hash = "bcdb3e22d9853794d48485e8d844cf8fd36e8f54ee9ea3c86cf203b4a3c4cda2"
 metafile = true
 
 [[files]]
@@ -14779,11 +14769,6 @@ hash = "67bcff9d20e71ad75a16a3de2c07652fa4041a5ed68f076592ee8f44c7c7ae8c"
 metafile = true
 
 [[files]]
-file = "mods/sophisticated-vh-compat.pw.toml"
-hash = "e384aad2b78a9222de851d6d0024a10b11e60724fbbd75aacda39000296ad8dd"
-metafile = true
-
-[[files]]
 file = "mods/spark-1-18-client-profiling-fix.pw.toml"
 hash = "894f1a6d9786b617b95023df59b3468893cdecdbfe87ecf51b9278ff5b623b90"
 metafile = true
@@ -14869,11 +14854,6 @@ hash = "7487bc2e3dc8cc4e90bc34f3e0ae013b588c3b1414c9328c0e031b74b8ca6f92"
 metafile = true
 
 [[files]]
-file = "mods/vault-armory.pw.toml"
-hash = "c98d518b34b8554c75be62a2ce678a046f0f0e92c1518935d872c60f349b4d47"
-metafile = true
-
-[[files]]
 file = "mods/vault-filters.pw.toml"
 hash = "70d854b2f35be62fb3838747d64d74726dd6748323167082cd6be2868d7bcc14"
 metafile = true
@@ -14884,33 +14864,8 @@ hash = "ae1d07a56f1e91f48b50b4d533751e1b6878a09e59aa12ef67cc94bb14f20f91"
 metafile = true
 
 [[files]]
-file = "mods/vault-hunters-official-mod.pw.toml"
-hash = "c6af0e70e41c0c24e8184a96e2f5179f2d5a86c8fb615d84713f15e18c7dfa23"
-metafile = true
-
-[[files]]
-file = "mods/vault-integrations.pw.toml"
-hash = "5ef58914b8a859772b73b18fb0215869ecaf4cea6c790e7b8827864b2d1dd439"
-metafile = true
-
-[[files]]
-file = "mods/vault-party-ui.pw.toml"
-hash = "e71f50b35ddb5fb82181dfad30fc1b3269333cc2af82cbb93bc1f6814718f5c3"
-metafile = true
-
-[[files]]
 file = "mods/vault-render-optimization.pw.toml"
 hash = "120de0b1d84714da1369b7d2da0169fffb87ce6eb00af0203e5113a2442bbfaa"
-metafile = true
-
-[[files]]
-file = "mods/vh-accelerator.pw.toml"
-hash = "1eb4820e08986ff85883acc0a1a086052786d4ed6a90f276cc633aca8b317194"
-metafile = true
-
-[[files]]
-file = "mods/vhat-can-i-roll-vault-hunters-3-addon.pw.toml"
-hash = "5555867ea4b003810b80941b7950afcd1cd96b6322e6a7f8da07c714e4657951"
 metafile = true
 
 [[files]]
