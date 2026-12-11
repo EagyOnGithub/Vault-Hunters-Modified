@@ -13989,14 +13989,6 @@ file = "defaultconfigs/xaero/lib/common.cfg"
 hash = "e027fcf33aea710373fb7ce3896ac216e81686066b7e37c1530fff14346de47a"
 
 [[files]]
-file = "mods/FastWorkbench-1.18.2-6.1.1.jar"
-hash = "f6bc20027a7ae63cf5d29480dc20bcaa8a7b2a364cb5045994dd83c031a4ea88"
-
-[[files]]
-file = "mods/SophisticatedVHCompat-1.18.2-0.0.3-all.jar"
-hash = "0be04e97492c4b859e6e3a7025ece88d7202c0fc68dffed0ab70d558f5289295"
-
-[[files]]
 file = "mods/ae2-things-forge.pw.toml"
 hash = "954e95463edeb24b8a13e06940077ce4a0b1e03198f3caf46d9ca20c3ecabe3e"
 metafile = true
@@ -14162,8 +14154,9 @@ hash = "ec07a59e95ec3c531c1e6b51e876e6afa5430fe5fb9b022067fa37dc0461b740"
 metafile = true
 
 [[files]]
-file = "mods/companioncodex-1.4.0.jar"
-hash = "a33dc38150a03dcdb87bff4319704e0754a894649c22a63ed1301822894fc28a"
+file = "mods/companion-codex.pw.toml"
+hash = "bcdb3e22d9853794d48485e8d844cf8fd36e8f54ee9ea3c86cf203b4a3c4cda2"
+metafile = true
 
 [[files]]
 file = "mods/compressium.pw.toml"
@@ -14353,6 +14346,11 @@ metafile = true
 [[files]]
 file = "mods/fastload.pw.toml"
 hash = "18e115dc1bca2f3f14d65f26e03a9f6d396d03b2b24a7bbd9bb0fc7dd7b7560f"
+metafile = true
+
+[[files]]
+file = "mods/fastworkbench.pw.toml"
+hash = "3192433f940257c03b21f7c13cdf0af8195c797c08d3f762da5eaf102a061cbc"
 metafile = true
 
 [[files]]
@@ -14778,6 +14776,11 @@ metafile = true
 [[files]]
 file = "mods/sophisticated-storage.pw.toml"
 hash = "67bcff9d20e71ad75a16a3de2c07652fa4041a5ed68f076592ee8f44c7c7ae8c"
+metafile = true
+
+[[files]]
+file = "mods/sophisticated-vh-compat.pw.toml"
+hash = "e384aad2b78a9222de851d6d0024a10b11e60724fbbd75aacda39000296ad8dd"
 metafile = true
 
 [[files]]
