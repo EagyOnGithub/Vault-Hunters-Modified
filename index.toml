@@ -13993,6 +13993,10 @@ file = "mods/FastWorkbench-1.18.2-6.1.1.jar"
 hash = "f6bc20027a7ae63cf5d29480dc20bcaa8a7b2a364cb5045994dd83c031a4ea88"
 
 [[files]]
+file = "mods/SophisticatedVHCompat-1.18.2-0.0.3-all.jar"
+hash = "0be04e97492c4b859e6e3a7025ece88d7202c0fc68dffed0ab70d558f5289295"
+
+[[files]]
 file = "mods/ae2-things-forge.pw.toml"
 hash = "954e95463edeb24b8a13e06940077ce4a0b1e03198f3caf46d9ca20c3ecabe3e"
 metafile = true
@@ -14774,11 +14778,6 @@ metafile = true
 [[files]]
 file = "mods/sophisticated-storage.pw.toml"
 hash = "67bcff9d20e71ad75a16a3de2c07652fa4041a5ed68f076592ee8f44c7c7ae8c"
-metafile = true
-
-[[files]]
-file = "mods/sophisticated-vh-compat.pw.toml"
-hash = "e384aad2b78a9222de851d6d0024a10b11e60724fbbd75aacda39000296ad8dd"
 metafile = true
 
 [[files]]
