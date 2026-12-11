@@ -14884,11 +14884,6 @@ hash = "ae1d07a56f1e91f48b50b4d533751e1b6878a09e59aa12ef67cc94bb14f20f91"
 metafile = true
 
 [[files]]
-file = "mods/vault-render-optimization.pw.toml"
-hash = "120de0b1d84714da1369b7d2da0169fffb87ce6eb00af0203e5113a2442bbfaa"
-metafile = true
-
-[[files]]
 file = "mods/vault_render_optimization.2.1.0.jar"
 hash = "88f83a1c84892d3e085573d02db5dc9555f59896dac7ccc13d97340b831f09a0"
 
