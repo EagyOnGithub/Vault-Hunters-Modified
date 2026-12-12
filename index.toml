@@ -13993,10 +13993,6 @@ file = "mods/SophisticatedVHCompat-1.18.2-0.0.3-all.jar"
 hash = "0be04e97492c4b859e6e3a7025ece88d7202c0fc68dffed0ab70d558f5289295"
 
 [[files]]
-file = "mods/VH-Accelerator-1.3.5.jar"
-hash = "5def3260908a9af635003fbfbe61b2e062cfe7040dddcc82deb249e5a99b4d2a"
-
-[[files]]
 file = "mods/VH-Accelerator-1.4.0.jar"
 hash = "70e64a847e9cbdd49be10047bea162a463c78a71746ace6c17ecc383c368b9b8"
 
