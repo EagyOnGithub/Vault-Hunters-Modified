@@ -14884,13 +14884,8 @@ hash = "ae1d07a56f1e91f48b50b4d533751e1b6878a09e59aa12ef67cc94bb14f20f91"
 metafile = true
 
 [[files]]
-file = "mods/vault-render-optimization.pw.toml"
-hash = "f7d806403e18de271069638d935fbce36365be89cb8c9f4977dd8c5514bc5909"
-metafile = true
-
-[[files]]
-file = "mods/vault_render_optimization.2.1.0.jar"
-hash = "88f83a1c84892d3e085573d02db5dc9555f59896dac7ccc13d97340b831f09a0"
+file = "mods/vault_render_optimization.2.1.1.jar"
+hash = "92e0d202425c26713a2b59867a0639e5ac5859dd7b40ca222354d6d647d1b9af"
 
 [[files]]
 file = "mods/vaultarmory-1.2.0.jar"
