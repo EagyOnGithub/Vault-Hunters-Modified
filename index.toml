@@ -14874,9 +14874,8 @@ hash = "7487bc2e3dc8cc4e90bc34f3e0ae013b588c3b1414c9328c0e031b74b8ca6f92"
 metafile = true
 
 [[files]]
-file = "mods/unobtanium-vault-hunters-fixes.pw.toml"
-hash = "c6c0784b99c7bc23e5fa000d9d68cdf90478a929a428eb34129983ff19af1ef7"
-metafile = true
+file = "mods/unobtainium-1.28.0.jar"
+hash = "aced7f1cab6f8d90e19388b941a6149879cce1ede2a2901af91e5392ea3ecb09"
 
 [[files]]
 file = "mods/vault-filters.pw.toml"
