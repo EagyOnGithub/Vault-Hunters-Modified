@@ -1,10 +1,6 @@
 hash-format = "sha256"
 
 [[files]]
-file = "cf-fix-files/.packwizignore"
-hash = "70d99934f35bc687c4256234e7b18ddb19e0bff6004ae000ffcd212a88277fa2"
-
-[[files]]
 file = "config/ChunkyMcChunkFace-common.toml"
 hash = "3a453d16e5d2c6150a87b979a0871889226aa7217588fc494ab39f5e4ef29bb5"
 
@@ -14870,11 +14866,6 @@ metafile = true
 [[files]]
 file = "mods/twigs.pw.toml"
 hash = "7487bc2e3dc8cc4e90bc34f3e0ae013b588c3b1414c9328c0e031b74b8ca6f92"
-metafile = true
-
-[[files]]
-file = "mods/unobtanium-vault-hunters-fixes.pw.toml"
-hash = "1033a25d6547127c2bd3dd9bbe7119fa01ab87bfe8c88d9606170e7168eddbb0"
 metafile = true
 
 [[files]]
