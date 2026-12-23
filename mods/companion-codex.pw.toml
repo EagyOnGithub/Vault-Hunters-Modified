@@ -1,13 +1,13 @@
 name = "Companion Codex  - Vault Hunters Addon"
-filename = "companioncodex-1.4.0.jar"
+filename = "companioncodex-1.4.1.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "15557612f51016402e5ca89949ec8f21fbac9485"
-url = "https://mediafilez.forgecdn.net/files/10174/417/companioncodex-1.4.0.jar"
+hash = "868a5b98fc1b8386bf1e23d3270e9e96f45987c3"
+url = "https://mediafilez.forgecdn.net/files/10286/997/companioncodex-1.4.1.jar"
 
 [update]
 [update.curseforge]
-file-id = 10174417
+file-id = 10286997
 project-id = 1564485
