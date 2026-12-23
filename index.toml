@@ -1,6 +1,10 @@
 hash-format = "sha256"
 
 [[files]]
+file = "cf-fix-files/.packwizignore"
+hash = "70d99934f35bc687c4256234e7b18ddb19e0bff6004ae000ffcd212a88277fa2"
+
+[[files]]
 file = "config/ChunkyMcChunkFace-common.toml"
 hash = "3a453d16e5d2c6150a87b979a0871889226aa7217588fc494ab39f5e4ef29bb5"
 
@@ -13989,14 +13993,6 @@ file = "defaultconfigs/xaero/lib/common.cfg"
 hash = "e027fcf33aea710373fb7ce3896ac216e81686066b7e37c1530fff14346de47a"
 
 [[files]]
-file = "mods/SophisticatedVHCompat-1.18.2-0.0.3-all.jar"
-hash = "0be04e97492c4b859e6e3a7025ece88d7202c0fc68dffed0ab70d558f5289295"
-
-[[files]]
-file = "mods/VH-Accelerator-1.4.0.jar"
-hash = "70e64a847e9cbdd49be10047bea162a463c78a71746ace6c17ecc383c368b9b8"
-
-[[files]]
 file = "mods/ae2-things-forge.pw.toml"
 hash = "954e95463edeb24b8a13e06940077ce4a0b1e03198f3caf46d9ca20c3ecabe3e"
 metafile = true
@@ -14112,8 +14108,9 @@ hash = "06fadd1cf6120d4c660bf130cc8e3f4c595d2b8471d2c8d860229df475ff1a18"
 metafile = true
 
 [[files]]
-file = "mods/chainedupdatesfix-forge-1.18.2-1.1.0.jar"
-hash = "f69091e4b54dd4319c70323be35d4c7d8efd8be0d02ec00bc6dc5e26381ec83e"
+file = "mods/chained-updates-fix.pw.toml"
+hash = "ed617331321724759429e053724d0b17e5abe0f15139e02fca0d3deb5a14fa29"
+metafile = true
 
 [[files]]
 file = "mods/chestmonster.pw.toml"
@@ -14161,8 +14158,9 @@ hash = "ec07a59e95ec3c531c1e6b51e876e6afa5430fe5fb9b022067fa37dc0461b740"
 metafile = true
 
 [[files]]
-file = "mods/companioncodex-1.4.0.jar"
-hash = "a33dc38150a03dcdb87bff4319704e0754a894649c22a63ed1301822894fc28a"
+file = "mods/companion-codex.pw.toml"
+hash = "de40190bdf55068dd8ed2a89a87f62bfdf3e80584d4df70f6e44d61eecdfcddb"
+metafile = true
 
 [[files]]
 file = "mods/compressium.pw.toml"
@@ -14785,6 +14783,11 @@ hash = "67bcff9d20e71ad75a16a3de2c07652fa4041a5ed68f076592ee8f44c7c7ae8c"
 metafile = true
 
 [[files]]
+file = "mods/sophisticated-vh-compat.pw.toml"
+hash = "e4dfdd435e8c33e696dec8df282bcf5dc990cbe3766ef690a4a5b98de5de52c5"
+metafile = true
+
+[[files]]
 file = "mods/spark-1-18-client-profiling-fix.pw.toml"
 hash = "894f1a6d9786b617b95023df59b3468893cdecdbfe87ecf51b9278ff5b623b90"
 metafile = true
@@ -14835,10 +14838,6 @@ hash = "562c6d904be108b47389a1ecdc5ef8b31155c200033d716a6cc038ad49a3b259"
 metafile = true
 
 [[files]]
-file = "mods/the_vault-1.18.2-22.0.3-remastered.7285.jar"
-hash = "c01ffb5ad4ee67bc6d9521f6740354f9980c5faa26286c0d16f6fbb287cb616e"
-
-[[files]]
 file = "mods/thermal-dynamics.pw.toml"
 hash = "f00e247eede31df32e4b5b201e3cd99e746c76a5ce504e64a2ea10a8ca0fd576"
 metafile = true
@@ -14874,8 +14873,14 @@ hash = "7487bc2e3dc8cc4e90bc34f3e0ae013b588c3b1414c9328c0e031b74b8ca6f92"
 metafile = true
 
 [[files]]
-file = "mods/unobtainium-1.28.0.jar"
-hash = "aced7f1cab6f8d90e19388b941a6149879cce1ede2a2901af91e5392ea3ecb09"
+file = "mods/unobtanium-vault-hunters-fixes.pw.toml"
+hash = "1033a25d6547127c2bd3dd9bbe7119fa01ab87bfe8c88d9606170e7168eddbb0"
+metafile = true
+
+[[files]]
+file = "mods/vault-armory.pw.toml"
+hash = "e7a95e47e5e8513261ccbc8b6129d3b9860b700415c8c667a684c94a68f0faec"
+metafile = true
 
 [[files]]
 file = "mods/vault-filters.pw.toml"
@@ -14888,24 +14893,34 @@ hash = "ae1d07a56f1e91f48b50b4d533751e1b6878a09e59aa12ef67cc94bb14f20f91"
 metafile = true
 
 [[files]]
-file = "mods/vault_render_optimization.2.1.1.jar"
-hash = "92e0d202425c26713a2b59867a0639e5ac5859dd7b40ca222354d6d647d1b9af"
+file = "mods/vault-hunters-official-mod.pw.toml"
+hash = "4197fc5ec7f2fcdbb411d1e91e5478b3ae81d193c41a66908c430f34acd2ac5e"
+metafile = true
 
 [[files]]
-file = "mods/vaultarmory-1.2.0.jar"
-hash = "744aa4f62c404053eb2f27438f8eeaa7f90dcdf5d70ee24f955a14e94a608ff6"
+file = "mods/vault-integrations.pw.toml"
+hash = "464ab053aba2ab11fa8d73d6f52d428d2a3f5c5dc826ab861fe8e0382721aa63"
+metafile = true
 
 [[files]]
-file = "mods/vaultintegrations-1.18.2-1.0.27.jar"
-hash = "fc6c84ea1e958645ebf850d01640b130cea7ed1019327549379922c7d0594ac0"
+file = "mods/vault-party-ui.pw.toml"
+hash = "a8c89807068610274525ec086f5af0965ebe7904a64f5c0df1fe98cf0b61fd01"
+metafile = true
 
 [[files]]
-file = "mods/vaultpartyui-2.0.1.jar"
-hash = "2011ec97abeca8aaf9b91bc9c8ce1102e0c683596b692516ab857a7f07ac5a9d"
+file = "mods/vault-render-optimization.pw.toml"
+hash = "9dff2924cf414ddd12db64fa2a4e0a9d88e51af836b83130b3b562a90ba7bfb0"
+metafile = true
 
 [[files]]
-file = "mods/vhatcaniroll-1.18.0.jar"
-hash = "36c880456d6c427ddae9d825e69cf3d2d46682e003f31454718e9e14aca2a80c"
+file = "mods/vh-accelerator.pw.toml"
+hash = "c4b91c6733fef16c8928206f95b3c1ddc334ea43bfef074a103d5937428782af"
+metafile = true
+
+[[files]]
+file = "mods/vhat-can-i-roll-vault-hunters-3-addon.pw.toml"
+hash = "6163e87bbdae7e29c22f2eecef9e3bea786956b4991511c116d79c1b58eed5e7"
+metafile = true
 
 [[files]]
 file = "mods/waddles.pw.toml"
