@@ -14900,7 +14900,7 @@ metafile = true
 
 [[files]]
 file = "mods/vault-render-optimization.pw.toml"
-hash = "9dff2924cf414ddd12db64fa2a4e0a9d88e51af836b83130b3b562a90ba7bfb0"
+hash = "c98f93e8694a4e28c40d7b53f5e47affa5cd032a534cc26e31f483df60bc1a67"
 metafile = true
 
 [[files]]
