@@ -15,7 +15,7 @@
             "color": "$questHighlight"
           },
           {
-            "text": "! Your quest book introduces the tools and systems you will meet along the way. Follow the main journey, and explore the side lessons when they become useful.\n\nPlaying together? A team shares the long-term progress you choose at creation. A party is the group entering a run together. Solo players can follow the same journey.",
+            "text": "! This quest book walks you through the tools and systems you will meet on your journey.\n\nPlaying with friends? Make a team to share your progress, or a party to run vaults together.",
             "color": "$text"
           }
         ]
@@ -228,23 +228,15 @@
             "color": "$questHighlight"
           },
           {
-            "text": ", placing your ",
+            "text": ". Placing a ",
             "color": "$text"
           },
           {
-            "text": "vault rock",
+            "text": "Vault Rock",
             "color": "$questHighlight"
           },
           {
-            "text": " on your ",
-            "color": "$text"
-          },
-          {
-            "text": "Vault Altar",
-            "color": "$questHighlight"
-          },
-          {
-            "text": " is how you obtain your recipe for crafting a ",
+            "text": " on it gives you the recipe for a ",
             "color": "$text"
           },
           {
@@ -252,7 +244,7 @@
             "color": "$questHighlight"
           },
           {
-            "text": ". Throw the items it asks for onto it, or right click it with an empty hand to feed it from your inventory. Blocks count too: a Copper Block is 9 Copper Ingots. Hold Shift to see the item names. When every pillar is done, give it a redstone signal.",
+            "text": ".",
             "color": "$text"
           },
           {
@@ -294,163 +286,7 @@
             "color": "$questHighlight"
           },
           {
-            "text": "! Place a ",
-            "color": "$text"
-          },
-          {
-            "text": "Vault Rock",
-            "color": "$questHighlight"
-          },
-          {
-            "text": " on your ",
-            "color": "$text"
-          },
-          {
-            "text": "Vault Altar",
-            "color": "$questHighlight"
-          },
-          {
-            "text": " and every pillar asks for one item. A Vault Crystal only ever asks for these:\n\n",
-            "color": "$text"
-          },
-          {
-            "text": "Stone",
-            "color": "$questHighlight"
-          },
-          {
-            "text": " or ",
-            "color": "$text"
-          },
-          {
-            "text": "Cobblestone",
-            "color": "$questHighlight"
-          },
-          {
-            "text": ", ",
-            "color": "$text"
-          },
-          {
-            "text": "Deepslate",
-            "color": "$questHighlight"
-          },
-          {
-            "text": " or ",
-            "color": "$text"
-          },
-          {
-            "text": "Cobbled Deepslate",
-            "color": "$questHighlight"
-          },
-          {
-            "text": ", ",
-            "color": "$text"
-          },
-          {
-            "text": "Diorite",
-            "color": "$questHighlight"
-          },
-          {
-            "text": ", ",
-            "color": "$text"
-          },
-          {
-            "text": "Andesite",
-            "color": "$questHighlight"
-          },
-          {
-            "text": " or ",
-            "color": "$text"
-          },
-          {
-            "text": "Granite",
-            "color": "$questHighlight"
-          },
-          {
-            "text": "\n",
-            "color": "$text"
-          },
-          {
-            "text": "Coal",
-            "color": "$questHighlight"
-          },
-          {
-            "text": " or ",
-            "color": "$text"
-          },
-          {
-            "text": "Charcoal",
-            "color": "$questHighlight"
-          },
-          {
-            "text": ", ",
-            "color": "$text"
-          },
-          {
-            "text": "Iron Ingots",
-            "color": "$questHighlight"
-          },
-          {
-            "text": ", ",
-            "color": "$text"
-          },
-          {
-            "text": "Copper Ingots",
-            "color": "$questHighlight"
-          },
-          {
-            "text": "\n",
-            "color": "$text"
-          },
-          {
-            "text": "From Vault Level 10: ",
-            "color": "$text"
-          },
-          {
-            "text": "Raw Porkchop",
-            "color": "$questHighlight"
-          },
-          {
-            "text": ", ",
-            "color": "$text"
-          },
-          {
-            "text": "Raw Beef",
-            "color": "$questHighlight"
-          },
-          {
-            "text": " or ",
-            "color": "$text"
-          },
-          {
-            "text": "Raw Chicken",
-            "color": "$questHighlight"
-          },
-          {
-            "text": ", and ",
-            "color": "$text"
-          },
-          {
-            "text": "Wheat",
-            "color": "$questHighlight"
-          },
-          {
-            "text": ", ",
-            "color": "$text"
-          },
-          {
-            "text": "Carrots",
-            "color": "$questHighlight"
-          },
-          {
-            "text": " or ",
-            "color": "$text"
-          },
-          {
-            "text": "Potatoes",
-            "color": "$questHighlight"
-          },
-          {
-            "text": "\n\nThe amounts grow with your Vault Level, so farms for these keep you crafting for good. Throw the items onto the altar or right click it with an empty hand, then give it a redstone signal. Crouch to see the item names.",
+            "text": "! Each pillar of the altar asks for one item: stone blocks, coal, iron or copper, and from level 10 raw meat and crops too. The amounts grow with your level, so farms pay off.\n\nThrow the items onto the altar or right click it with an empty hand, blocks count too. Then give it a redstone signal.",
             "color": "$text"
           },
           {
@@ -492,7 +328,7 @@
             "color": "$questHighlight"
           },
           {
-            "text": " asks for two items, and you pay only one of them. The gold ",
+            "text": " asks for two items, and you only pay one of them. The gold ",
             "color": "$text"
           },
           {
@@ -508,7 +344,7 @@
             "color": "$questHighlight"
           },
           {
-            "text": ", room for more catalysts and inscriptions, and 15 more seconds of vault time. The plain item makes a normal crystal.\n\nExotic pillars also improve the vault's ",
+            "text": " and 15 more seconds of vault time, and every exotic pillar improves your odds of a ",
             "color": "$text"
           },
           {
@@ -516,15 +352,7 @@
             "color": "$questHighlight"
           },
           {
-            "text": ". A plain crystal gets one about a third of the time, a crystal with all four exotic items more than half the time, and every exotic pillar moves you closer. Exotic rolls can also give ",
-            "color": "$text"
-          },
-          {
-            "text": "Iridescent",
-            "color": "$questHighlight"
-          },
-          {
-            "text": ", which doubles Prismatic's catalyst fragment bonus, and Champion's Abode stays as rare as before. The table below shows the odds at your level.\n\nThe first item you put on a pillar decides it, so you can mix them. A crystal made with all four exotic items can start a ",
+            "text": ". The table below shows the odds at your level.\n\nYou can mix them, the first item you put on a pillar decides it. A crystal made with all four exotic items can start a ",
             "color": "$text"
           },
           {
@@ -532,7 +360,7 @@
             "color": "$questHighlight"
           },
           {
-            "text": ". JEI shows what each pillar can ask for.",
+            "text": ".",
             "color": "$text"
           }
         ]
@@ -748,23 +576,7 @@
       "descriptionData": {
         "description": [
           {
-            "text": "Your first ordinary vault is ",
-            "color": "$text"
-          },
-          {
-            "text": "Elixir",
-            "color": "$questHighlight"
-          },
-          {
-            "text": ". Fill its bar, then finish at a lit ",
-            "color": "$text"
-          },
-          {
-            "text": "Lodestone",
-            "color": "$questHighlight"
-          },
-          {
-            "text": ".\n\n1. Open a ",
+            "text": "Build a portal out of ",
             "color": "$text"
           },
           {
@@ -772,7 +584,7 @@
             "color": "$questHighlight"
           },
           {
-            "text": " portal with your crystal. Mark your way back and watch the timer.\n\n2. Loot chests, mine ores and defeat enemies to earn ",
+            "text": " and use your crystal on it. Your first vault is ",
             "color": "$text"
           },
           {
@@ -780,7 +592,15 @@
             "color": "$questHighlight"
           },
           {
-            "text": ". Follow the HUD to see what is filling the bar.\n\n3. Claim this quest for a Vault Sword and Shield. A Forge is not needed for these rewards.\n\nUnder ",
+            "text": ": loot chests, mine ores and kill mobs to fill the bar, then finish at a lit ",
+            "color": "$text"
+          },
+          {
+            "text": "Lodestone",
+            "color": "$questHighlight"
+          },
+          {
+            "text": ". Watch the timer and mark your way back.\n\nUnder ",
             "color": "$text"
           },
           {
@@ -792,11 +612,11 @@
             "color": "$text"
           },
           {
-            "text": "Beginner’s Grace",
+            "text": "Beginner's Grace",
             "color": "$questHighlight"
           },
           {
-            "text": " keeps your belongings on death. Read Death & Recovery before that protection ends.\n\nCompleting the objective awards a crate. Place it and sneak-right-click to open it. Returning through the portal is a safe bail, not an objective completion.",
+            "text": " keeps your items if you die. Completing the vault gives you a crate, place it and sneak-right-click to open it.",
             "color": "$text"
           }
         ]
@@ -839,15 +659,15 @@
             "color": "$questHighlight"
           },
           {
-            "text": ", ",
+            "text": " ",
             "color": "$text"
           },
           {
-            "text": "Beginner’s Grace",
+            "text": "Beginner's Grace",
             "color": "$questHighlight"
           },
           {
-            "text": " ends. Know your death rules before your next vault.\n\n1. Normal: a spirit lets you buy back your belongings at a ",
+            "text": " ends.\n\nNormal: buy back your items from your spirit at a ",
             "color": "$text"
           },
           {
@@ -855,23 +675,23 @@
             "color": "$questHighlight"
           },
           {
-            "text": ". Prepare the station and recovery currency.\n\n2. Casual: keep your items, but ",
+            "text": ".\nCasual: keep your items but ",
             "color": "$text"
           },
           {
-            "text": "lose the run’s XP",
+            "text": "lose the run's XP",
             "color": "$questWarning"
           },
           {
-            "text": ". Hardcore: ",
+            "text": ".\nHardcore: ",
             "color": "$text"
           },
           {
-            "text": "lose your carried items",
+            "text": "your carried items are lost",
             "color": "$questWarning"
           },
           {
-            "text": ".\n\n3. Mixed worlds let each player choose a mode at ",
+            "text": ".\n\nIn Mixed worlds each player picks their mode at ",
             "color": "$text"
           },
           {
@@ -879,7 +699,7 @@
             "color": "$questHighlight"
           },
           {
-            "text": ". Check your choice.",
+            "text": ".",
             "color": "$text"
           }
         ]
@@ -906,7 +726,7 @@
       "descriptionData": {
         "description": [
           {
-            "text": "In Normal mode, the ",
+            "text": "If you die in Normal mode, sneak-right-click your spirit to pick it up and right-click the ",
             "color": "$text"
           },
           {
@@ -914,31 +734,7 @@
             "color": "$questHighlight"
           },
           {
-            "text": " lets you buy back what you carried when you died.\n\n1. Sneak-right-click your spirit to pick it up. Right-click the ",
-            "color": "$text"
-          },
-          {
-            "text": "Spirit Extractor",
-            "color": "$questHighlight"
-          },
-          {
-            "text": " to place it.\n\n2. Inspect the price in Vault Gold, then pay to recover your belongings.\n\nPrepare before ",
-            "color": "$text"
-          },
-          {
-            "text": "Beginner’s Grace",
-            "color": "$questHighlight"
-          },
-          {
-            "text": " ends at ",
-            "color": "$text"
-          },
-          {
-            "text": "level 20",
-            "color": "$questHighlight"
-          },
-          {
-            "text": ". This quest does not ask you to die. Casual and Hardcore use different death rules.",
+            "text": " with it. Pay its price in Vault Gold to get your items back.",
             "color": "$text"
           }
         ]
@@ -1080,15 +876,15 @@
       "descriptionData": {
         "description": [
           {
-            "text": "Store your materials once. Use them at your stations.\n\n1. Save eight ",
+            "text": "Store your materials once and use them at every station. Craft the ",
             "color": "$text"
           },
           {
-            "text": "Wooden Chest Scrolls",
+            "text": "Vault Stash",
             "color": "$questHighlight"
           },
           {
-            "text": " for a ",
+            "text": " from a ",
             "color": "$text"
           },
           {
@@ -1096,7 +892,7 @@
             "color": "$questHighlight"
           },
           {
-            "text": ", then surround that chest with eight planks.\n\n2. ",
+            "text": " and eight planks.\n\n",
             "color": "$text"
           },
           {
@@ -1112,27 +908,11 @@
             "color": "$questHighlight"
           },
           {
-            "text": " into your personal stash. Loose hotbar items stay with you.\n\n3. Stations spend what you carry and what is in your stash. Other stash blocks reach the same personal storage.\n\n",
+            "text": " into your stash, and every stash block reaches the same storage. ",
             "color": "$text"
           },
           {
-            "text": "Backpacks",
-            "color": "$questHighlight"
-          },
-          {
-            "text": " in your hotbar or offhand are included. Teams can choose ",
-            "color": "$text"
-          },
-          {
-            "text": "Share Stash",
-            "color": "$questHighlight"
-          },
-          {
-            "text": ". ",
-            "color": "$text"
-          },
-          {
-            "text": "The Stash cannot be used inside a vault",
+            "text": "The Stash can't be used inside a vault",
             "color": "$questWarning"
           },
           {
@@ -1695,47 +1475,7 @@
             "color": "$questHighlight"
           },
           {
-            "text": ".\n\n1. ",
-            "color": "$text"
-          },
-          {
-            "text": "Elixir",
-            "color": "$questHighlight"
-          },
-          {
-            "text": ": fill the bar and finish at a lit ",
-            "color": "$text"
-          },
-          {
-            "text": "Lodestone",
-            "color": "$questHighlight"
-          },
-          {
-            "text": ".\n\n2. ",
-            "color": "$text"
-          },
-          {
-            "text": "Braziers",
-            "color": "$questHighlight"
-          },
-          {
-            "text": ": light the required number by controlling the ring around each one, then leave through the portal.\n\nBefore ",
-            "color": "$text"
-          },
-          {
-            "text": "level 20",
-            "color": "$questHighlight"
-          },
-          {
-            "text": ", read Death & Recovery in Your Build. ",
-            "color": "$text"
-          },
-          {
-            "text": "Beginner’s Grace",
-            "color": "$questHighlight"
-          },
-          {
-            "text": " will end.\n\nScavenger joins the random pool at 20; ",
+            "text": ". Light the braziers by controlling the ring around each one, then leave through the portal.\n\nScavenger joins at level 20, ",
             "color": "$text"
           },
           {
@@ -1751,7 +1491,7 @@
             "color": "$questHighlight"
           },
           {
-            "text": " join at 50. Seals have separate crafting unlocks.",
+            "text": " at level 50.",
             "color": "$text"
           }
         ]
@@ -1778,7 +1518,7 @@
       "descriptionData": {
         "description": [
           {
-            "text": "Right-click unidentified gear in your hand or in any inventory slot to identify it on the spot. The ",
+            "text": "Right-click unidentified gear in your hand or inventory to identify it on the spot. The ",
             "color": "$text"
           },
           {
@@ -1786,7 +1526,7 @@
             "color": "$questHighlight"
           },
           {
-            "text": " identifies everything you carry at once, handy after a full vault.\n\n1. Acquire the stand and right-click it to identify your gear.\n\n2. Claim this quest for a Vault Helmet, Chestplate, Leggings and Boots.",
+            "text": " identifies everything you carry at once, handy after a full vault.",
             "color": "$text"
           }
         ]
@@ -1837,7 +1577,7 @@
             "color": "$questHighlight"
           },
           {
-            "text": " turns unwanted equipment into useful scrap. Recycle something you no longer need.\n\nIts Scrap in Vaults filter can scrap selected drops automatically. Choose rarity and legendary categories carefully; uniques are excluded. Leave every box off if you prefer to inspect your drops yourself.\n\nCan be powered with FE to recycle almost instantly, requires 50 FE/t.",
+            "text": " turns unwanted gear into useful scrap. Its Scrap in Vaults filter can scrap the drops you pick automatically, uniques are never scrapped.\n\nPower it with 50 FE/t to recycle almost instantly.",
             "color": "$text"
           }
         ]
@@ -1868,7 +1608,15 @@
       "descriptionData": {
         "description": [
           {
-            "text": "Forge new gear when you need it. Your opening quest already provides a Sword and Shield.\n\n1. Choose a piece and a crafting level. Higher levels cost more. The Forge spends Vault Scrap, Painite, Chromatic Iron, Carbon and coins from your inventory, ",
+            "text": "The ",
+            "color": "$text"
+          },
+          {
+            "text": "Vault Forge",
+            "color": "$questHighlight"
+          },
+          {
+            "text": " crafts new gear. Pick a piece and a level, higher levels cost more, and it takes the materials from your inventory, ",
             "color": "$text"
           },
           {
@@ -1876,15 +1624,15 @@
             "color": "$questHighlight"
           },
           {
-            "text": " or Stash.\n\n2. Invest Vault Scrap with Put in to raise Blacksmithing. Crafting does not raise it or spend that investment.\n\n3. Inspect the quality panel. Lower-level gear needs less proficiency for the same quality step.\n\nThe Forge also makes rare foci, Ascendant Marks and ",
+            "text": " or Stash.\n\nPut Vault Scrap in to raise Blacksmithing, which improves the quality of what you craft, and crafting never spends it. The Forge also makes rare foci, Ascendant Marks and any ",
             "color": "$text"
           },
           {
-            "text": "trinkets",
+            "text": "trinket",
             "color": "$questHighlight"
           },
           {
-            "text": " you have discovered. Build it when you can afford the station and the crafts you want.",
+            "text": " you have found.",
             "color": "$text"
           }
         ]
@@ -2350,7 +2098,7 @@
             "color": "$questHighlight"
           },
           {
-            "text": " outside a vault and try your attacks and abilities on it. Change one part of your build, then compare the result.\n\nYour player screen shows Damage, Power and defensive stats. Hold Shift to inspect their sources. The dummy helps compare damage; a boss will also test your movement and defences.",
+            "text": " outside a vault and try your attacks and abilities on it. Hold Shift on your player screen to see where your Damage and Power come from.",
             "color": "$text"
           }
         ]
@@ -2368,7 +2116,7 @@
       "descriptionData": {
         "description": [
           {
-            "text": "The ",
+            "text": "Craft a ",
             "color": "$text"
           },
           {
@@ -2376,7 +2124,7 @@
             "color": "$questHighlight"
           },
           {
-            "text": " offers three ",
+            "text": " and pick one of its three ",
             "color": "$text"
           },
           {
@@ -2392,23 +2140,7 @@
             "color": "$questHighlight"
           },
           {
-            "text": " before you take it. Craft a table and choose a bounty that fits your next vault.\n\nYou can normally take one bounty at a time. The ",
-            "color": "$text"
-          },
-          {
-            "text": "Bounty Hunter",
-            "color": "$questHighlight"
-          },
-          {
-            "text": " expertise lets you take two at once.\n\nFinish the task within one vault. ",
-            "color": "$text"
-          },
-          {
-            "text": "Unfinished progress resets when you leave.",
-            "color": "$questWarning"
-          },
-          {
-            "text": " Hold ",
+            "text": ". Finish the task within one vault, then come back to the table to claim it. Hold ",
             "color": "$text"
           },
           {
@@ -2416,15 +2148,7 @@
             "color": "$questHighlight"
           },
           {
-            "text": " to see your active bounties and progress.\n\nReturn to the ",
-            "color": "$text"
-          },
-          {
-            "text": "Bounty Table",
-            "color": "$questHighlight"
-          },
-          {
-            "text": " to claim a finished bounty. A new scroll takes its place without a cooldown.",
+            "text": " to see your progress.",
             "color": "$text"
           }
         ]
@@ -2455,7 +2179,7 @@
       "descriptionData": {
         "description": [
           {
-            "text": "Claiming an ordinary bounty pays its shown reward and ",
+            "text": "Claiming a bounty pays its reward and ",
             "color": "$text"
           },
           {
@@ -2463,7 +2187,7 @@
             "color": "$questHighlight"
           },
           {
-            "text": ". ",
+            "text": ", and ",
             "color": "$text"
           },
           {
@@ -2479,7 +2203,7 @@
             "color": "$questHighlight"
           },
           {
-            "text": ".\n\nRank rewards are claimed separately at the ",
+            "text": ". Claim rank rewards at the ",
             "color": "$text"
           },
           {
@@ -2487,7 +2211,7 @@
             "color": "$questHighlight"
           },
           {
-            "text": ". Your first rank gives you an ",
+            "text": ": your first rank gives an ",
             "color": "$text"
           },
           {
@@ -2495,7 +2219,7 @@
             "color": "$questHighlight"
           },
           {
-            "text": ". Later ranks give you artifacts, titles, trails and gear transmogs. Hover your rank to inspect the reward ladder and your bounty rarity odds.\n\nHigher ranks improve your chance of rarer bounty rewards. The rank has no cap: after rank 10, each new rank costs 150 ",
+            "text": ", later ranks give artifacts, titles, trails and transmogs. Hover your rank to see them.\n\nThe rank has no cap, after rank 10 every 150 ",
             "color": "$text"
           },
           {
@@ -2503,43 +2227,11 @@
             "color": "$questHighlight"
           },
           {
-            "text": " and rewards a ",
+            "text": " gives a new rank and a ",
             "color": "$text"
           },
           {
             "text": "Bounty Crate",
-            "color": "$questHighlight"
-          },
-          {
-            "text": ".\n\nYou can refresh the board for ",
-            "color": "$text"
-          },
-          {
-            "text": "Vault Gold",
-            "color": "$questHighlight"
-          },
-          {
-            "text": ". Refreshing or abandoning raises the next refresh price; claiming finished bounties lowers it.\n\nLater, ",
-            "color": "$text"
-          },
-          {
-            "text": "Greed Bounties",
-            "color": "$questHighlight"
-          },
-          {
-            "text": " pay ",
-            "color": "$text"
-          },
-          {
-            "text": "Greed Reputation",
-            "color": "$questHighlight"
-          },
-          {
-            "text": " instead of ordinary item rewards and ",
-            "color": "$text"
-          },
-          {
-            "text": "Renown",
             "color": "$questHighlight"
           },
           {
@@ -2763,7 +2455,7 @@
       "descriptionData": {
         "description": [
           {
-            "text": "Build specialised storage as your collection grows.\n\n1. A ",
+            "text": "A ",
             "color": "$text"
           },
           {
@@ -2771,7 +2463,7 @@
             "color": "$questHighlight"
           },
           {
-            "text": " stores deep material stacks. Save eight ",
+            "text": " holds deep stacks of materials, craft one from eight ",
             "color": "$text"
           },
           {
@@ -2779,7 +2471,7 @@
             "color": "$questHighlight"
           },
           {
-            "text": " to craft one.\n\n2. Sneak-place an upgrade onto an existing chest. Gilded stores ",
+            "text": ". Sneak-place an upgrade on it to change it: Gilded stores ",
             "color": "$text"
           },
           {
@@ -2787,23 +2479,7 @@
             "color": "$questHighlight"
           },
           {
-            "text": ", Ornate stores gear, and Enigma is personal.\n\nYou do not need every chest type now. Your first ",
-            "color": "$text"
-          },
-          {
-            "text": "Wooden Vault Chest",
-            "color": "$questHighlight"
-          },
-          {
-            "text": " can instead become a ",
-            "color": "$text"
-          },
-          {
-            "text": "Vault Stash",
-            "color": "$questHighlight"
-          },
-          {
-            "text": "; a second one can wait.",
+            "text": ", Ornate stores gear and Enigma is personal.",
             "color": "$text"
           }
         ]
@@ -2899,15 +2575,11 @@
       "descriptionData": {
         "description": [
           {
-            "text": "An ",
-            "color": "$text"
-          },
-          {
-            "text": "Alchemy Archive",
+            "text": "Alchemy Archives",
             "color": "$questHighlight"
           },
           {
-            "text": " offers improved draughts for your potion. Choosing a better roll improves your personal best, which applies to your potions.\n\nReturn to the ",
+            "text": " deep in dungeons offer better draughts for your potion. Pick one that beats your best roll, then set your effects at the ",
             "color": "$text"
           },
           {
@@ -2915,7 +2587,7 @@
             "color": "$questHighlight"
           },
           {
-            "text": " to select the effects you want. Research adds charges and slots. Draughts refresh instead of stacking, and their bonuses still respect the normal stat caps.",
+            "text": ".",
             "color": "$text"
           }
         ]
@@ -3009,7 +2681,7 @@
       "descriptionData": {
         "description": [
           {
-            "text": "An Objective Seal chooses the objective on your crystal.\n\n1. Choose a seal in the Workbench's Objectives tab.\n\n2. Read its rules and preview how the objective works.\n\n3. Craft it, then place it in the Crystal tab's Seal socket.\n\nSeal recipes unlock at different levels. A seal obtained from another source can be used earlier. Objective Modifiers have their own socket.",
+            "text": "An Objective Seal sets the objective of your crystal. Craft one on the Workbench's Objectives tab and put it in the Seal socket on the Crystal tab. Seal recipes unlock at different levels.",
             "color": "$text"
           }
         ]
@@ -3241,17 +2913,17 @@
         "vaultExp": 0
       },
       "unlockedBy": "",
-      "name": "Chaos: finish the tasks, then leave",
+      "name": "Chaos: finish the tasks",
       "descriptionData": {
         "description": [
           {
-            "text": "Chaos gives you a series of timed tasks. Completing a task adds a blessing; running out of time adds a curse. These effects stay for the rest of the run.\n\nFinish the final task, then leave through the starting portal to complete the vault. Chaos does not take you out automatically. A Chaos crystal can still take modifiers, but uses the Chaos theme.",
+            "text": "Chaos gives you a series of timed tasks. Completing a task adds a blessing; running out of time adds a curse. These effects stay for the rest of the run.\n\nFinish the final task to complete the vault. Chaos sends you home a few seconds later. A Chaos crystal can still take modifiers, but uses the Chaos theme.",
             "color": "$text"
           }
         ]
       },
       "presentation": {
-        "goal": "Complete a Chaos Vault and leave through the start portal.",
+        "goal": "Complete a Chaos Vault.",
         "preview": "chaos",
         "visualStyle": "inline"
       }
@@ -4256,7 +3928,7 @@
       "descriptionData": {
         "description": [
           {
-            "text": "Use transmogrification to change the appearance of eligible equipment. Your unlocked looks are cosmetic choices.\n\nThe Looks screen keeps your trails and aura choices together. Explore them when you want to change your style; they do not gate later level chapters.",
+            "text": "The Transmogrification Table changes how your gear looks, using any look you have unlocked. Trails and auras are on the Looks screen.",
             "color": "$text"
           }
         ]
@@ -4611,15 +4283,11 @@
       "descriptionData": {
         "description": [
           {
-            "text": "Vault ",
-            "color": "$text"
-          },
-          {
             "text": "God Altars",
             "color": "$questHighlight"
           },
           {
-            "text": " offer challenges that build reputation with their god. Read the task and decide whether it suits your run.\n\nGod reputation supports charms and later build choices. It is a side pursuit; completing an altar is not a prerequisite for reaching the next chapter of the quest book.",
+            "text": " in the vault offer challenges from their god. Complete them to build reputation with that god, which makes their charms stronger.",
             "color": "$text"
           }
         ]
@@ -4689,7 +4357,7 @@
             "color": "$questHighlight"
           },
           {
-            "text": " will then present you with up to 3 options of imbuement, imbuing a modifier has a success chance to make it stronger, upgrading its values.\n\nAfter a successful imbuement, if the gear originally had the Living modifier, the living modifier will be removed from the gear piece.\n\nIf the imbuement fails, the gear becomes corrupted and the modifier will instead be downgraded.\n\nBoth imbued and corrupted gear can no longer be modified in the ",
+            "text": " will then present you with up to 3 options of imbuement, imbuing a modifier has a success chance to make it stronger, upgrading its values.\n\nAfter a successful imbuement, if the gear originally had the Living modifier, the living modifier will be removed from the gear piece.\n\nIf the imbuement fails, the gear becomes corrupted and the modifier will instead be downgraded.\n\nCorrupted gear can no longer be modified in the ",
             "color": "$text"
           },
           {
@@ -4697,7 +4365,7 @@
             "color": "$questHighlight"
           },
           {
-            "text": ", however, imbued gear can still be sealed.\n\nInteract with an ",
+            "text": ", imbued gear still can.\n\nInteract with an ",
             "color": "$text"
           },
           {
@@ -4748,7 +4416,7 @@
             "color": "$questHighlight"
           },
           {
-            "text": " become new ways to develop your character. Build a deck, explore its relationships and inspect the ",
+            "text": " open up. Build a deck and take a look at the ",
             "color": "$text"
           },
           {
@@ -4756,7 +4424,7 @@
             "color": "$questHighlight"
           },
           {
-            "text": ".\n\nThese systems offer different goals. Explore their lessons at your own pace.",
+            "text": ".",
             "color": "$text"
           }
         ]
@@ -5916,7 +5584,7 @@
       "descriptionData": {
         "description": [
           {
-            "text": "Check your Artifact Projector for missing pieces. ",
+            "text": "Missing artifacts? ",
             "color": "$text"
           },
           {
@@ -5924,7 +5592,7 @@
             "color": "$questHighlight"
           },
           {
-            "text": " challenges earn Embers that the ",
+            "text": " challenges earn Embers, and the ",
             "color": "$text"
           },
           {
@@ -5932,31 +5600,7 @@
             "color": "$questHighlight"
           },
           {
-            "text": " can turn into missing artifacts. The ",
-            "color": "$text"
-          },
-          {
-            "text": "Herald",
-            "color": "$questHighlight"
-          },
-          {
-            "text": " requires ",
-            "color": "$text"
-          },
-          {
-            "text": "level 100",
-            "color": "$questHighlight"
-          },
-          {
-            "text": " and a completed ",
-            "color": "$text"
-          },
-          {
-            "text": "artifact puzzle",
-            "color": "$questHighlight"
-          },
-          {
-            "text": ".\n\nPrepare your build, potion and deck, repair eligible damaged gear with a Repair Core, and practise your rotation on a ",
+            "text": " turns them into the pieces you lack. Repair your gear with a Repair Core and try your build on a ",
             "color": "$text"
           },
           {
@@ -5964,7 +5608,7 @@
             "color": "$questHighlight"
           },
           {
-            "text": " before taking the fight.",
+            "text": " before the fight.",
             "color": "$text"
           }
         ]
@@ -5982,7 +5626,7 @@
       "descriptionData": {
         "description": [
           {
-            "text": "Beyond ",
+            "text": "Past ",
             "color": "$text"
           },
           {
@@ -5990,7 +5634,7 @@
             "color": "$questHighlight"
           },
           {
-            "text": ", your levels can keep increasing, but ordinary levels no longer grant more Skill or ",
+            "text": " you keep levelling, but you no longer get Skill or ",
             "color": "$text"
           },
           {
@@ -5998,31 +5642,7 @@
             "color": "$questHighlight"
           },
           {
-            "text": ".\n\nComplete the ",
-            "color": "$text"
-          },
-          {
-            "text": "artifact puzzle",
-            "color": "$questHighlight"
-          },
-          {
-            "text": " and prepare for the ",
-            "color": "$text"
-          },
-          {
-            "text": "Herald",
-            "color": "$questHighlight"
-          },
-          {
-            "text": ". Defeating it opens Greed and ",
-            "color": "$text"
-          },
-          {
-            "text": "Prestige",
-            "color": "$questHighlight"
-          },
-          {
-            "text": " as separate ways forward.",
+            "text": ".",
             "color": "$text"
           }
         ]
@@ -6057,7 +5677,7 @@
             "color": "$questHighlight"
           },
           {
-            "text": ", complete the ",
+            "text": ", with your ",
             "color": "$text"
           },
           {
@@ -6065,7 +5685,7 @@
             "color": "$questHighlight"
           },
           {
-            "text": " and prepare to face the ",
+            "text": " complete, you can face the ",
             "color": "$text"
           },
           {
@@ -6073,15 +5693,7 @@
             "color": "$questHighlight"
           },
           {
-            "text": ". Check your equipment, potion and build before entering.\n\nDefeating the ",
-            "color": "$text"
-          },
-          {
-            "text": "Herald",
-            "color": "$questHighlight"
-          },
-          {
-            "text": " opens Greed and ",
+            "text": ". Beat it to open Greed and ",
             "color": "$text"
           },
           {
@@ -6089,15 +5701,7 @@
             "color": "$questHighlight"
           },
           {
-            "text": ". The first ",
-            "color": "$text"
-          },
-          {
-            "text": "Greed Trial",
-            "color": "$questHighlight"
-          },
-          {
-            "text": " is a new fight against the Vessel; you do not need to grind reputation before that first trial.",
+            "text": ".",
             "color": "$text"
           }
         ]
@@ -6136,7 +5740,7 @@
       "descriptionData": {
         "description": [
           {
-            "text": "Spend Knowledge on permanent powers when you are ready.\n\n1. Lower tiers support higher ones.\n\n2. Inspect every choice before confirming.\n\n3. ",
+            "text": "Spend Knowledge on permanent powers. Lower tiers lead to higher ones, and ",
             "color": "$text"
           },
           {
@@ -6144,13 +5748,13 @@
             "color": "$questHighlight"
           },
           {
-            "text": " has no respec. Buying a power is optional here.",
+            "text": " has no respec, so choose carefully.",
             "color": "$text"
           }
         ]
       },
       "presentation": {
-        "goal": "Open the Prestige tab and read its purchase rules; do not require buying a power.",
+        "goal": "Open the Prestige tab.",
         "preview": "items",
         "visualStyle": "none"
       }
@@ -6170,15 +5774,7 @@
             "color": "$questHighlight"
           },
           {
-            "text": ", and take your first trial. The ",
-            "color": "$text"
-          },
-          {
-            "text": "Herald",
-            "color": "$questHighlight"
-          },
-          {
-            "text": " is the entry requirement; your first attempt needs no reputation grind.\n\nDefeat the Vessel to unlock ",
+            "text": ", and take your first trial. Beat the Vessel to unlock ",
             "color": "$text"
           },
           {
@@ -6186,11 +5782,11 @@
             "color": "$questHighlight"
           },
           {
-            "text": " 1. Dying does not raise your tier. Watch its red telegraphs and use the openings between attacks. Your first victory grants the ",
+            "text": " 1 and get the ",
             "color": "$text"
           },
           {
-            "text": "Greed Anchor",
+            "text": "Greedy Anchor",
             "color": "$questHighlight"
           },
           {
@@ -6319,7 +5915,7 @@
       "descriptionData": {
         "description": [
           {
-            "text": "At ",
+            "text": "From ",
             "color": "$text"
           },
           {
@@ -6327,7 +5923,7 @@
             "color": "$questHighlight"
           },
           {
-            "text": " 1, your ",
+            "text": " 1 your ",
             "color": "$text"
           },
           {
@@ -6335,7 +5931,7 @@
             "color": "$questHighlight"
           },
           {
-            "text": " offers one ",
+            "text": " offers a ",
             "color": "$text"
           },
           {
@@ -6343,7 +5939,7 @@
             "color": "$questHighlight"
           },
           {
-            "text": " alongside its other work. Complete and claim it to earn reputation. Ordinary vaults at your selected ",
+            "text": ". Claim it for reputation, which opens your next trial. Ordinary vaults at your selected ",
             "color": "$text"
           },
           {
@@ -6351,23 +5947,7 @@
             "color": "$questHighlight"
           },
           {
-            "text": " also build reputation.\n\nReputation opens your next progression trial. Greed Coins pay for ",
-            "color": "$text"
-          },
-          {
-            "text": "Mr Greedy",
-            "color": "$questHighlight"
-          },
-          {
-            "text": "'s services. You can progress through ordinary vaults and bounties, ",
-            "color": "$text"
-          },
-          {
-            "text": "Greed Rush",
-            "color": "$questHighlight"
-          },
-          {
-            "text": ", or a mixture of both.",
+            "text": " earn reputation too.",
             "color": "$text"
           }
         ]
@@ -6493,7 +6073,7 @@
             "color": "$text"
           },
           {
-            "text": "Greed Anchor",
+            "text": "Greedy Anchor",
             "color": "$questHighlight"
           },
           {
@@ -6505,7 +6085,7 @@
             "color": "$questHighlight"
           },
           {
-            "text": ". He offers three saved deals, a plain spark and a paid rethink of his offers. Read each outcome and price before choosing.\n\nGreed Coins pay for his services. Reputation opens progression trials instead. Greedy's Reset can also refresh his offers when you successfully ",
+            "text": ". He offers three saved deals, a plain spark and a paid rethink of his offers, all for Greed Coins. Greedy's Reset can also refresh his offers when you ",
             "color": "$text"
           },
           {
@@ -6519,7 +6099,7 @@
         ]
       },
       "presentation": {
-        "goal": "Place the Greed Anchor and meet Mr Greedy.",
+        "goal": "Place the Greedy Anchor and meet Mr Greedy.",
         "preview": "items",
         "visualStyle": "none"
       }
@@ -6579,7 +6159,7 @@
       "descriptionData": {
         "description": [
           {
-            "text": "Apply better ",
+            "text": "Apply ",
             "color": "$text"
           },
           {
@@ -6587,31 +6167,15 @@
             "color": "$questHighlight"
           },
           {
-            "text": " to improve your personal Codex.\n\n1. Find a starting roll at the ",
-            "color": "$text"
-          },
-          {
-            "text": "Etching Table",
-            "color": "$questHighlight"
-          },
-          {
-            "text": ".\n\n2. Only an applied improvement teaches the Codex.\n\n3. Loose drops and previews do not teach it.\n\nChoose an ability or Non Ability ",
-            "color": "$text"
-          },
-          {
-            "text": "Etchings",
-            "color": "$questHighlight"
-          },
-          {
             "text": " at the ",
             "color": "$text"
           },
           {
-            "text": "Etching Table",
+            "text": "Etching Application Table",
             "color": "$questHighlight"
           },
           {
-            "text": ". Greed Coins buy a reliable starting roll.\n\nOnly the best copy of the same etching contributes. Different relevant damage ",
+            "text": " to teach your Codex. Only an applied etching that beats your best counts, loose drops and previews don't. Greed Coins buy a reliable starting roll.\n\nOnly your best copy of an etching counts, but different damage ",
             "color": "$text"
           },
           {
@@ -6625,7 +6189,7 @@
         ]
       },
       "presentation": {
-        "goal": "Acquire an Etching Table, then apply an etching to a piece of gear.",
+        "goal": "Acquire an Etching Application Table, then apply an etching to a piece of gear.",
         "preview": "items",
         "visualStyle": "item"
       }
@@ -6722,7 +6286,7 @@
             "color": "$questHighlight"
           },
           {
-            "text": "'s deals can improve Drip, protect or restore equipment, change found ",
+            "text": "'s deals can improve Drip, protect or restore gear, change found ",
             "color": "$text"
           },
           {
@@ -6746,13 +6310,13 @@
             "color": "$questHighlight"
           },
           {
-            "text": ". Read the price, eligible item and possible result. An improvement is not always guaranteed.\n\nSome services appear at later tiers or need particular items. Inspect what is available, then decide whether any offer helps your build. You can leave without buying or rethinking.",
+            "text": ". Some show up at later tiers or need a certain item, and not every deal is a sure thing.",
             "color": "$text"
           }
         ]
       },
       "presentation": {
-        "goal": "Inspect an available deal and its eligible item; buying is optional.",
+        "goal": "Check Mr Greedy's deals.",
         "preview": "items",
         "visualStyle": "none"
       }
@@ -6772,7 +6336,7 @@
       "descriptionData": {
         "description": [
           {
-            "text": "Deeper Greed Crates can contain new build pieces. From crate ",
+            "text": "Deeper Greed Crates can drop new build pieces. From crate ",
             "color": "$text"
           },
           {
@@ -6788,7 +6352,7 @@
             "color": "$questHighlight"
           },
           {
-            "text": " use your total Vault God reputation. Without reputation, they offer no benefit.\n\nSuper ",
+            "text": " scale with your total Vault God reputation, so with no reputation they do nothing.\n\nSuper ",
             "color": "$text"
           },
           {
@@ -6804,15 +6368,7 @@
             "color": "$questHighlight"
           },
           {
-            "text": " improve ordinary vault preparation. Greedy Meals give XP. These are possible drops, so keep building with what you find; extra levels do not grant ordinary post-100 Skill or ",
-            "color": "$text"
-          },
-          {
-            "text": "Expertise Points",
-            "color": "$questHighlight"
-          },
-          {
-            "text": ".",
+            "text": " boost your ordinary vaults, and Greedy Meals give XP.",
             "color": "$text"
           }
         ]
@@ -6846,7 +6402,7 @@
             "color": "$questHighlight"
           },
           {
-            "text": " prepares an ordinary crystal for a rematch at your selected ",
+            "text": " turns an ordinary crystal into a Vessel rematch at your selected ",
             "color": "$text"
           },
           {
@@ -6854,7 +6410,7 @@
             "color": "$questHighlight"
           },
           {
-            "text": ". A practice rematch does not advance your permanent tier or pay rewards by itself.\n\nAdd a ",
+            "text": ". On its own it is only practice, with no rewards or tier progress. Add a ",
             "color": "$text"
           },
           {
@@ -6862,7 +6418,7 @@
             "color": "$questHighlight"
           },
           {
-            "text": " in the objective-modifier socket to enable the rewarded run. Up to four players can enter together; survival and the run's payout rules still matter. You can practise without finding an Effigy first.",
+            "text": " to the objective modifier socket for the rewarded run. Up to four players can go in together.",
             "color": "$text"
           }
         ]
@@ -7099,15 +6655,7 @@
       "descriptionData": {
         "description": [
           {
-            "text": "Timekeepers provide time. Hoardkeepers provide Greed, and completing their trial raises a chest. Raid and Boss Trials offer their own objectives and crates. Mega variants bring a harder challenge and larger reward.\n\nTrial crates still need a successful cash-out. These encounters improve your run's rewards; winning an in-run Trial does not unlock your next permanent ",
-            "color": "$text"
-          },
-          {
-            "text": "Greed Tier",
-            "color": "$questHighlight"
-          },
-          {
-            "text": ".",
+            "text": "Timekeepers give time. Hoardkeepers give Greed, and beating their trial raises a chest. Raid and Boss Trials have their own objectives and crates, and Mega versions are harder with bigger rewards. Trial crates still need a cash-out.",
             "color": "$text"
           }
         ]
@@ -7165,7 +6713,7 @@
             "color": "$questHighlight"
           },
           {
-            "text": "'s arrival locks the room. His hits take Greed from your bar first. Once it is empty, those hits hurt you. Watch his attacks and make room to move.\n\nDefeating him earns bar progress, a key and reputation through your cash-out. Friends can enter the room to help. You can choose your route without seeking him out every run.",
+            "text": " locks the room when he arrives. His hits drain your Greed bar first, then you. Beat him for bar progress, a key and reputation when you cash out. Friends can join the fight.",
             "color": "$text"
           }
         ]
@@ -7281,17 +6829,17 @@
         "vaultExp": 0
       },
       "unlockedBy": "",
-      "name": "Wagers: read the cost before taking one",
+      "name": "Wagers",
       "descriptionData": {
         "description": [
           {
-            "text": "A wager offers a reward for a cost or risk. Read it before accepting: it may remove time or increase every Greed bar's cost. Start-room offers close when the timer starts; other pillars can appear during the run.\n\nRead how its rewards are delivered, especially keys. In a party, the choice can affect your friends too. Leaving a wager alone is always an option.",
+            "text": "A wager pillar offers a reward for a cost, like less time or pricier Greed bars. Start-room wagers close when the timer starts, others can show up during the run. In a party, your choice hits everyone.",
             "color": "$text"
           }
         ]
       },
       "presentation": {
-        "goal": "Read a wager and decide whether it suits the run. Taking it is optional.",
+        "goal": "Read the lesson.",
         "preview": "items",
         "visualStyle": "none"
       }
@@ -7317,7 +6865,7 @@
         ]
       },
       "presentation": {
-        "goal": "Read the bet’s displayed target and confirm you understand the risk.",
+        "goal": "Read the lesson.",
         "preview": "items",
         "visualStyle": "none"
       }

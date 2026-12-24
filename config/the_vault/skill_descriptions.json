@@ -391,7 +391,7 @@
         "color": "yellow"
       },
       {
-        "text": "\n\nWorks in every vault, no item needed. It points at the "
+        "text": "\n\nPoints at the "
       },
       {
         "text": "Vault Exit",
@@ -412,28 +412,7 @@
         "color": "yellow"
       },
       {
-        "text": "\n\nIn a vault your first target pick is free, then switching has a 2 minute cooldown. On Impossible and Fragged each switch costs "
-      },
-      {
-        "text": "10% max health",
-        "color": "#FFFFFF"
-      },
-      {
-        "text": "\n\n"
-      },
-      {
-        "text": "Lodestone",
-        "color": "yellow"
-      },
-      {
-        "text": " and "
-      },
-      {
-        "text": "Astrolabe",
-        "color": "yellow"
-      },
-      {
-        "text": " add more targets."
+        "text": " in every vault"
       }
     ],
     "Lodestone": [
@@ -1156,6 +1135,16 @@
       },
       {
         "text": "portion of Sophisticated Storage\n\nThese limited barrels can store multiple (thousands) of stacks of one item in one block, and can be upgraded using the Tier Upgrades."
+      },
+      {
+        "text": "\n\nAdds rewards to "
+      },
+      {
+        "text": "Mod Boxes",
+        "color": "aqua"
+      },
+      {
+        "text": "!"
       }
     ],
     "Sophisticated Interface": [
@@ -1168,6 +1157,16 @@
       },
       {
         "text": "\n\nThe Sophisticated Storage Controller links storage solutions from Sophisticated Storage together so they can be used as one singular storage system."
+      },
+      {
+        "text": "\n\nAdds rewards to "
+      },
+      {
+        "text": "Mod Boxes",
+        "color": "aqua"
+      },
+      {
+        "text": "!"
       }
     ],
     "Sophisticated Storage": [
@@ -1583,6 +1582,16 @@
       },
       {
         "text": "mod!\n\nThis mod provides you with upgrades furnaces, making your smelting processing much quicker."
+      },
+      {
+        "text": "\n\nAdds rewards to "
+      },
+      {
+        "text": "Mod Boxes",
+        "color": "aqua"
+      },
+      {
+        "text": "!"
       }
     ],
     "RFTools Base": [
@@ -1628,21 +1637,17 @@
         "color": "yellow"
       },
       {
-        "text": "mod!\n\nThis mod can help you transfer both items and experience wirelessly. It provides you with the ability to pick up things from the floor and is very useful in mob farms.\n\n"
+        "text": "mod!\n\nThis mod can help you transfer both items and experience wirelessly. It provides you with the ability to pick up things from the floor and is very useful in mob farms."
       },
       {
-        "text": "Modular Router items",
-        "color": "#90FF00"
+        "text": "\n\nAdds rewards to "
       },
       {
-        "text": " are also added to "
+        "text": "Mod Boxes",
+        "color": "aqua"
       },
       {
-        "text": "mod boxes",
-        "color": "#FFD700"
-      },
-      {
-        "text": " once unlocked."
+        "text": "!"
       }
     ],
     "Dark Utilities": [
@@ -14198,21 +14203,21 @@
     ],
     "Prime_Amplification": [
       {
-        "text": "Amplify your "
+        "text": "Amplifies your existing "
       },
       {
         "text": "area of effect",
         "color": "#E9C375"
       },
       {
-        "text": " while being above "
+        "text": " while above "
       },
       {
         "text": "80% mana",
         "color": "#0353D7"
       },
       {
-        "text": ". Each rank adds a share of the area of effect you already have from gear, cards and greed nodes, so +40% becomes +60% at rank 8. Without any area of effect it does nothing.\n\n1 "
+        "text": ".\n\n1 "
       },
       {
         "text": "+5%",
@@ -15465,7 +15470,7 @@
         "color": "yellow"
       },
       {
-        "text": " mod!\n\nPlace an Altar Conduit on top of your Vault Altar and link your storage to it with Link Cards: Refined Storage, Applied Energistics, QIO, storage controllers, chests and barrels. It fills the altar for you, and it can take from your Vault Stash too."
+        "text": " mod!\n\nThis mod lets an Altar Conduit fill your Vault Altar from your storage."
       }
     ],
     "Marketer": [
@@ -15906,7 +15911,7 @@
     ],
     "GluttonyPower": [
       {
-        "text": "Food is eaten instantly and your Vault Potion holds 1 more charge. Toggle it with P."
+        "text": "Food is eaten instantly and your Vault Potion holds 1 more charge."
       }
     ],
     "Fruity": [
@@ -15916,7 +15921,7 @@
     ],
     "CatDodge": [
       {
-        "text": "75% chance to dodge arrows, and explosions near you break no blocks. Toggle it with P."
+        "text": "75% chance to dodge arrows, and explosions near you break no blocks."
       }
     ],
     "FallImmunity": [
@@ -15926,17 +15931,17 @@
     ],
     "RegenerationPower": [
       {
-        "text": "Permanent Regeneration I. Toggle it with P."
+        "text": "Permanent Regeneration I."
       }
     ],
     "ShadowCloakPower": [
       {
-        "text": "Mobs ignore you until you make noise, then the cloak drops for 20 seconds. Champions, elites, illagers and bosses still see you. Toggle it with P."
+        "text": "Mobs ignore you while you stay quiet."
       }
     ],
     "TheCarapace": [
       {
-        "text": "Immune to fire and to harmful effects, except Time Acceleration, Bleed and Levitation. Toggle it with P."
+        "text": "Immune to fire and to harmful effects, except Time Acceleration, Bleed and Levitation."
       }
     ],
     "KineticImmunity": [
@@ -15951,22 +15956,22 @@
     ],
     "TripleJump": [
       {
-        "text": "Jump two more times in the air. Toggle it with P."
+        "text": "Jump two more times in the air."
       }
     ],
     "ElytraWings": [
       {
-        "text": "Fly like you wear an elytra, without wearing one. Toggle it with P."
+        "text": "Fly like you wear an elytra, without wearing one."
       }
     ],
     "AetherSparkTrinket": [
       {
-        "text": "Hold jump in the air for a short boost upwards, once per jump. Toggle it with P."
+        "text": "Hold jump in the air for a short boost upwards, once per jump."
       }
     ],
     "StepUpPower": [
       {
-        "text": "Walk up full blocks without jumping. Toggle it with P."
+        "text": "Walk up full blocks without jumping."
       }
     ],
     "TemporalShardChance": [
@@ -16074,7 +16079,7 @@
     ],
     "ChainMiner": [
       {
-        "text": "Vein and area mining jump across up to 3 blocks of air. Toggle it with P."
+        "text": "Vein and area mining jump across up to 3 blocks of air."
       }
     ],
     "CrateTier": [
@@ -16092,18 +16097,11 @@
         "text": "Unlocks "
       },
       {
-        "text": "Craft Augments",
+        "text": "Augment crafting",
         "color": "yellow"
       },
       {
-        "text": " at the Crystal Workbench!\n\nCraft the augment of any theme you have won a vault of from an "
-      },
-      {
-        "text": "Augment Piece",
-        "color": "yellow"
-      },
-      {
-        "text": ", and Augment Pieces start dropping from vault crates."
+        "text": " at the Crystal Workbench!"
       }
     ],
     "Might_II": [

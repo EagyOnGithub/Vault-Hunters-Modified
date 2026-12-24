@@ -78,7 +78,7 @@ hash = "c69177c87ea6f85cd9d3b4a9372cbcd6b389dae4ea7377e370a23626dddc1c8d"
 
 [[files]]
 file = "config/bcc-common.toml"
-hash = "6b67a2d7cb5e0b944cb76867d602d462b52d526e6f70159715b976ed33bf0269"
+hash = "1add7a765d4569baf3d0994705d1d86bac39d979aff2bdab83ca7934a2443ae9"
 
 [[files]]
 file = "config/bhmenu-client.toml"
@@ -786,11 +786,11 @@ hash = "11ef4c2666fa094b456310710c2b5cb8babbd71982d4d187c9a80ad4011d8014"
 
 [[files]]
 file = "config/the_vault/abilities.json"
-hash = "604680862401b7b2ed1bcaeff2b36d1db3870bf627016f3de1b8269fd36d1c1d"
+hash = "c19dcfbcb685f83922dc016c8c403d767cfb23471c3f55f411cca6006d905945"
 
 [[files]]
 file = "config/the_vault/abilities_descriptions.json"
-hash = "bee73b6d66121f13b98f9ae97d5b195f8dc631b5d89de75d0659d236c853fd57"
+hash = "fe3ebfca2dcf5e7789bd99dffb50e1708080ceaeefc4d130838866dead796ccc"
 
 [[files]]
 file = "config/the_vault/abilities_drill_dig_deny.json"
@@ -798,11 +798,11 @@ hash = "cd5aef4230778ff80bfee9f451c24c7c6e71880482d358ed75ce2ea867b51b1e"
 
 [[files]]
 file = "config/the_vault/abilities_group.json"
-hash = "40e9f5e38fc3044f5c2f8e06263b344c6d8f1ebd231629e1492582e718697412"
+hash = "7876ee5c9bc8fa0278fdfb9f2a7eb1dc666fedf5e0cbba7264c6f9982c55ce1f"
 
 [[files]]
 file = "config/the_vault/abilities_gui_styles.json"
-hash = "d34b5b99f23caa311db22cd0c852d05207a6533e714bf08a8cffec5cb6a0f8a9"
+hash = "dbc04214eb7510aff94fecc543c29da7658eda338c998286f569b347c0d4e0fe"
 
 [[files]]
 file = "config/the_vault/abilities_vein_miner_deny.json"
@@ -914,7 +914,7 @@ hash = "c15f94ee9a41f45cc2ddfb2fcd3a98034c9958bd9a6dc180357c222e345c8377"
 
 [[files]]
 file = "config/the_vault/card/modifiers.json"
-hash = "3ca3f17f1ca1d539f3d997ffee8ec824f3b0cd1c0ca8fec4f4c741aed7402176"
+hash = "24ead6316602d69481fb368e7db69e79692d3f999e38143d84e6f1725128cb27"
 
 [[files]]
 file = "config/the_vault/card/scalers.json"
@@ -954,7 +954,7 @@ hash = "6bb9bf6b5f9ebe230d38ca96290ede1795c41f0246d1dbb4640260689ed3b674"
 
 [[files]]
 file = "config/the_vault/champions.json"
-hash = "420b7d91de664c963f2fe7883facaffcaf57705235b13841b1dae54b448dcab4"
+hash = "a32cba93e8c25551a4c5d1fe079d7f8ec0dc912fe3c546bea0f15473d2b8a98c"
 
 [[files]]
 file = "config/the_vault/chaos.json"
@@ -966,7 +966,7 @@ hash = "48da9ce1db34c82af6730660f9bed384c58633fb1313c63dcb3f423f164598bf"
 
 [[files]]
 file = "config/the_vault/colors.json"
-hash = "1c7ec5d25a511cc123313ee884db67dd9b6ea5a6292b8ed7035de3fc8d749d1e"
+hash = "ea411cd7b2f8a3d72b0419824b6c3d7da682ae5f78075306e4412894a43b34b9"
 
 [[files]]
 file = "config/the_vault/companion_relics.json"
@@ -1070,7 +1070,7 @@ hash = "43ab6a4b2409c3b6a12c997900ae3a60b642b12864d9a3883950afc4fce14d68"
 
 [[files]]
 file = "config/the_vault/gear/etchings.json"
-hash = "ab25d5719c40f126e0eb2522078f21e088c6c0f9712c1dc66916302061234f00"
+hash = "87dc4326bf5e52ccc06dbff067bd863a4b6d500aa8b63f9a2e507e24e73fef20"
 
 [[files]]
 file = "config/the_vault/gear/gear_common.json"
@@ -1094,7 +1094,7 @@ hash = "67f7edb23abc98ad4d2f00530d2a8b31852d10014801b06946c1551e2f4624c9"
 
 [[files]]
 file = "config/the_vault/gear/gear_tags.json"
-hash = "171adbec3e56cc1cb27ec44f3e497880b4f9cffcd73265f646a397d99165c3d0"
+hash = "832ca0b9685d32fe704fec870c36b2bd6b0fa21e8d2fa4be07a9af7490ab092c"
 
 [[files]]
 file = "config/the_vault/gear/modifier_tooltips.json"
@@ -1122,7 +1122,7 @@ hash = "800b43d520f4acab9d8e8d9cb3bc6beb5c0f155a74f68696134bb49cb3b5f4e7"
 
 [[files]]
 file = "config/the_vault/gear_model_roll_rarities.json"
-hash = "2586b4cb0995e495eb4f15ac7db63316414241051bf8cfaf3395cf9170f90f15"
+hash = "7f3062559d6b9f0e625040975d3e9f9e45fc9cd439baee8761acc2d2acb8c344"
 
 [[files]]
 file = "config/the_vault/gear_modifiers/bottle.json"
@@ -2178,7 +2178,7 @@ hash = "66d6c80d9e1e92fa7f36da12ec1e44170bc4cdfc3273c7bf943e4adf305e8c19"
 
 [[files]]
 file = "config/the_vault/gen/1.0/loot_tables/treasure_chest_50.json"
-hash = "a80262eae17889b1497c5843e80c70b3dc58a9d557124693cbebc4302b68188b"
+hash = "c6a6d19e14434ece544eaa1232c23e465960aa375c57a9f6eb61a247eb17373e"
 
 [[files]]
 file = "config/the_vault/gen/1.0/loot_tables/treasure_pillar.json"
@@ -2878,7 +2878,7 @@ hash = "8c63598b0e3c07c97576a7f671fd842105fb491acc5cfed4369311fd89427f13"
 
 [[files]]
 file = "config/the_vault/gen/1.0/palettes/generic/spawners/dungeon_settings.json"
-hash = "dad645835ba5a57fa1c6dcd9a0d40704d7fda964a70b9d0c0d6dc267b26fcb2c"
+hash = "e368593e4ae4519434657fe5e9ebbe3f572c96571738018b534d9b2960f9e5e1"
 
 [[files]]
 file = "config/the_vault/gen/1.0/palettes/generic/spawners/easter_mobs.json"
@@ -9530,7 +9530,7 @@ hash = "a72fffc0f3979f12775ce817b9fc0f35a841d8b2a39601e5855b537bfda44f23"
 
 [[files]]
 file = "config/the_vault/gen/1.0/structures/vault/starts/herald.nbt"
-hash = "f66a79c2e15a85280da465fa4e60ac7db970f15324beb416333a3822bc0a5780"
+hash = "16bf1e7e9afab66e3b63b47ea52fd1c4e61895046d381570b89c09e089ec21af"
 
 [[files]]
 file = "config/the_vault/gen/1.0/structures/vault/starts/personal_vault_start1.nbt"
@@ -13098,15 +13098,15 @@ hash = "a2ab03735e69363cdf0b1f5719e8b5490ee0facc8f613584fec5fce8489a9d07"
 
 [[files]]
 file = "config/the_vault/greed/greed_rush.json"
-hash = "a6c70d75e9007ab2ba03a5e752860743ff88e4a67bc59e9cd17600f294202353"
+hash = "c872f968c3a3168e9f4cdd4f8aa8a78fa0207ccca992486dc3d099e58a91f43c"
 
 [[files]]
 file = "config/the_vault/greed/greed_trader.json"
-hash = "a1edad3b3d797c70de1dbdf796d9e535a32ffe52d53737e6f37bde6c640197f1"
+hash = "82e0daa82220f05976581984a43e6b5e1031a51f66a838b6f8eecb44a63c3193"
 
 [[files]]
 file = "config/the_vault/greed/greed_tree.json"
-hash = "dc8aaddfb84af86bad78013ee62fb571efeaa1d69c40f5c7f3b0d2a1562c1b66"
+hash = "248794c69a0d4985c5a7c3d3417e12e61ef772468f3426b48c0f7623a45d1de5"
 
 [[files]]
 file = "config/the_vault/greed/greed_vaults.json"
@@ -13398,7 +13398,7 @@ hash = "3817376f5223adda8a57211ebcc1e60bb16d8d06dae39130aa63ce74fc2ed1dd"
 
 [[files]]
 file = "config/the_vault/menu_player_stat_description.json"
-hash = "cb1d97d32c0a40fdf51b3f3dc6dbe6b58534bab124f5e786f2331ffe138a684f"
+hash = "9f9a6ef7b5a061c081963f42091cb1ef7817802586f915e3d7da5f80998cd699"
 
 [[files]]
 file = "config/the_vault/mob_spawns.json"
@@ -13418,7 +13418,7 @@ hash = "e7354c22e472194e40ad0f6c40db5d2ef5fd294e752a3823911161f4d4f33279"
 
 [[files]]
 file = "config/the_vault/monolith.json"
-hash = "db6faa56314b3fec846398becb0bcd80449ef1213b0d4488a946032fc8274659"
+hash = "53570de9c9df1a0fdfe0078fcb45e2574e6002c9babf9fc30480aefea7d9424c"
 
 [[files]]
 file = "config/the_vault/mystery_box.json"
@@ -13494,11 +13494,11 @@ hash = "f7ce00e1dbfe1ca30c61f3e46ad8991677eb657f11b9f09f83ad88e9bbca8a3f"
 
 [[files]]
 file = "config/the_vault/quest/quests.json"
-hash = "3900d5ee1811dd2cf860e462c6f83080a2d9c7b5d8f1ad82dc130505be63c3dc"
+hash = "c0ce4b697e9b00952812b3f60f65034dc678ac8248c417b66322f19a41d8f074"
 
 [[files]]
 file = "config/the_vault/quest/sky_quests.json"
-hash = "8cbf526f3ab06c1dda73235c66f2720ab58e8b2a395492ed02d1aecb8271b593"
+hash = "241eeac8ae0de962047e74dea6b79f723b2c74e9650e6aa08cf5b7eff104cb79"
 
 [[files]]
 file = "config/the_vault/raid/raid_vault.json"
@@ -13574,7 +13574,7 @@ hash = "fbd5d52968064c3d23e712ab5bf438b01c447f0677d95ebadad7ef6aa67f9b7d"
 
 [[files]]
 file = "config/the_vault/royale_presets.json"
-hash = "5a3cd1c596c504c2d10dc17a2e00987c30c5122cee55f4468f10ac6d2278a740"
+hash = "f475df7b5f66bfbedc81be1aa7554473f5ec43ab11da6892592615756e88df61"
 
 [[files]]
 file = "config/the_vault/sand_event.json"
@@ -13618,7 +13618,7 @@ hash = "9c4bfce4394d20d6ff58d706fb4ae4bbcc00cc4d3a888a8521facfe5d6a5d2a9"
 
 [[files]]
 file = "config/the_vault/skill_descriptions.json"
-hash = "c2e6808d697e21d4bd9bbfae182846dd242277d630e3207ac4f12ba41a808fbf"
+hash = "d4c413d90f0e7bbb0da71bf6683a6cf965f8a2e1a460da16545615a693dd1571"
 
 [[files]]
 file = "config/the_vault/skill_gates.json"
@@ -13678,7 +13678,7 @@ hash = "f7207cdf0ee519eaa368d8b9d9571bd04713984af029607d5bc4822c3c84f51b"
 
 [[files]]
 file = "config/the_vault/tooltip.json"
-hash = "df097727d9a9e14a1da0b097d625e503ee333b3f6b5b6d3c5d7b38cb14ab0e20"
+hash = "8d81fbd6b657c8408af49db4a4307092b2391f1f7b3a952a97e43a5d357ef3c4"
 
 [[files]]
 file = "config/the_vault/trader_exclusions.json"
@@ -13698,7 +13698,7 @@ hash = "9940ee0b296b929d267e95c8189366a82db00728dad42f6e13ddae10ab786383"
 
 [[files]]
 file = "config/the_vault/trinket.json"
-hash = "6c902598fd4b5f82f7c24213a86c5c4d0363e2e8db5ff669dd35e6f80c959968"
+hash = "a0f2cba04f5fae571b481c65f5a9d829357f2ef6d2fc2b179aa4ec2fb8f10e21"
 
 [[files]]
 file = "config/the_vault/trinket_combinations.json"
@@ -13714,7 +13714,7 @@ hash = "a75d277e82bd3a616363e977e290601e027e46af7299f930d80511c292dfc8fe"
 
 [[files]]
 file = "config/the_vault/unique_codex.json"
-hash = "20ec1d80b1b3b3049d722a5c7bdd707eb7325dfb92402545e4b1fe60f3ac4a8e"
+hash = "6e997bc2708c2e4f806237fe3203ac715a08c1ea0d384f7054552b3eb1dd0bc5"
 
 [[files]]
 file = "config/the_vault/unique_discovery.json"
@@ -13822,7 +13822,7 @@ hash = "e807a03fc75ce4137e350d36696cdffc13bf7e861b181da423d09f93d39076b6"
 
 [[files]]
 file = "config/the_vault/vault_modifiers.json"
-hash = "4b51f76a266fe43f4be2f60a1f557a8c84b0c635a58e4d353157e35c5c106d23"
+hash = "fe96816bd0ac52b61aa8f595369d65c1f9abf7b954b8d12a336d3f9f22f7c563"
 
 [[files]]
 file = "config/the_vault/vault_necklace.json"
@@ -13858,7 +13858,7 @@ hash = "1f1bd7e5c76ba15c1b29549f74c6b018e8b9607835bfeff35ded3c2e5a02d788"
 
 [[files]]
 file = "config/the_vault/vault_stash.json"
-hash = "b36838448ab4cd665a2faf53703ff05deec729e75eab2c0135410dcda456509c"
+hash = "44f9bc4ba6c5d5f7e999af1b098d679648a7121767250589744a3623969a785d"
 
 [[files]]
 file = "config/the_vault/vault_stats.json"
@@ -14259,7 +14259,7 @@ hash = "25264330b2befcd47c343bdfe0106af7d4b4c777f6c306e7aa7cebebd8e33ee6"
 metafile = true
 
 [[files]]
-file = "mods/deimos-fabric-forge-neoforge.pw.toml"
+file = "mods/deimos-lib.pw.toml"
 hash = "1d812a008d49564a5b395c74348cd2694eba390442a4d343dc9d1b8638d76b07"
 metafile = true
 
@@ -14885,7 +14885,7 @@ metafile = true
 
 [[files]]
 file = "mods/vault-hunters-official-mod.pw.toml"
-hash = "4197fc5ec7f2fcdbb411d1e91e5478b3ae81d193c41a66908c430f34acd2ac5e"
+hash = "96794858b58704be621a5e88d6e51db544a7a50e75814ebc20699e3a8a7949c4"
 metafile = true
 
 [[files]]
@@ -14905,7 +14905,7 @@ metafile = true
 
 [[files]]
 file = "mods/vh-accelerator.pw.toml"
-hash = "c4b91c6733fef16c8928206f95b3c1ddc334ea43bfef074a103d5937428782af"
+hash = "5b374be40a2e18696c5ee7960d86cdfba2ea146118f6061c794f7910d3a63907"
 metafile = true
 
 [[files]]

@@ -66,8 +66,8 @@
         "display": {
           "name": "Greedy",
           "color": "#f2c94c",
-          "description": "No longer has an effect. Greed Tier only scales mobs in Greed Rush vaults.",
-          "descriptionFormatted": "No longer has an effect. Greed Tier only scales mobs in Greed Rush vaults.",
+          "description": "No longer has an effect",
+          "descriptionFormatted": "No longer has an effect",
           "icon": "the_vault:gui/modifiers/greedy"
         }
       },
@@ -3994,8 +3994,8 @@
         "display": {
           "name": "Greed Tier",
           "color": "#f2c94c",
-          "description": "This vault plays your greed tier: one stack per tier. Mobs and the objective grow with it, every tier spawns 5% more chests and coin piles, and completing the vault pays Greed Reputation.",
-          "descriptionFormatted": "This vault plays your greed tier: one stack per tier. Mobs and the objective grow with it, every tier spawns 5% more chests and coin piles, and completing the vault pays Greed Reputation.",
+          "description": "Mobs and the objective scale with your Greed Tier, +5% chests and coin piles per tier",
+          "descriptionFormatted": "Mobs and the objective scale with your Greed Tier, +5% chests and coin piles per tier",
           "icon": "the_vault:gui/modifiers/greed"
         }
       },
@@ -4234,7 +4234,7 @@
         "display": {
           "name": "Greed",
           "color": "#f2c94c",
-          "description": "This vault is a Greed Rush. More chests, ores and mobs than a normal vault. Vault Fruit and temporal modifiers can't be used and companions will not join you in this vault.",
+          "description": "More chests, ores and mobs. No Vault Fruit, temporal modifiers or companions",
           "icon": "the_vault:gui/modifiers/greed"
         }
       }

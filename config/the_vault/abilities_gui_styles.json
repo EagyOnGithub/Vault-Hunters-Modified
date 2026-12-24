@@ -361,8 +361,8 @@
         "Earthquake_Singularity": {
           "icon": "the_vault:gui/abilities/singularity"
         },
-        "Earthquake_Tremor": {
-          "icon": "the_vault:gui/abilities/tremor"
+        "Earthquake_Big_Boom": {
+          "icon": "the_vault:gui/abilities/big_boom"
         }
       }
     },
