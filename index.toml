@@ -14905,12 +14905,12 @@ metafile = true
 
 [[files]]
 file = "mods/vh-accelerator.pw.toml"
-hash = "5b374be40a2e18696c5ee7960d86cdfba2ea146118f6061c794f7910d3a63907"
+hash = "530ec3818192f8f31ffc6bef3201f7ba1bd44e3ba78bad57cc5d0b50d792732f"
 metafile = true
 
 [[files]]
 file = "mods/vhat-can-i-roll-vault-hunters-3-addon.pw.toml"
-hash = "6163e87bbdae7e29c22f2eecef9e3bea786956b4991511c116d79c1b58eed5e7"
+hash = "29d166834c6f93bf0facea408a87b2fa3d4a1d2eead52938688840445a04b33b"
 metafile = true
 
 [[files]]

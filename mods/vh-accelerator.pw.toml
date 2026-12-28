@@ -1,13 +1,13 @@
 name = "VH Accelerator"
-filename = "VH-Accelerator-1.5.0.jar"
+filename = "VH-Accelerator-1.5.1.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "5da2b9474e9855dea5ff04c9cfe93938e2d04652"
-url = "https://mediafilez.forgecdn.net/files/10565/156/VH-Accelerator-1.5.0.jar"
+hash = "03bdd1c7e64ab219e2a772efe656fe7beb5733a3"
+url = "https://mediafilez.forgecdn.net/files/10669/246/VH-Accelerator-1.5.1.jar"
 
 [update]
 [update.curseforge]
-file-id = 10565156
+file-id = 10669246
 project-id = 1629601
