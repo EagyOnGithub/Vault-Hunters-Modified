@@ -1,13 +1,13 @@
 name = "Vault Render Optimization"
-filename = "vault_render_optimization.2.2.0.jar"
+filename = "vault_render_optimization.2.2.1.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "5949d81271d757e7160cd12f307256aabe7bccde"
-url = "https://mediafilez.forgecdn.net/files/10565/145/vault_render_optimization.2.2.0.jar"
+hash = "5a1c4bfc7b3edf9f3b989f8d63c397baaee3ff7e"
+url = "https://mediafilez.forgecdn.net/files/10814/489/vault_render_optimization.2.2.1.jar"
 
 [update]
 [update.curseforge]
-file-id = 10565145
+file-id = 10814489
 project-id = 1637635
